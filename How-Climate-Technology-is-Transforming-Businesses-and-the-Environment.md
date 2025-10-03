@@ -51,10 +51,13 @@ Climate technology is transforming the way businesses approach risk, sustainabil
 ## **FAQs**
 
 **Q1. What is climate technology?**
+
 Climate technology refers to digital tools, analytics, and innovations designed to help businesses and communities manage environmental challenges and reduce climate impact.
 
 **Q2. How does climate technology benefit businesses?**
+
 It provides data-driven insights for risk management, resource optimization, regulatory compliance, and sustainable growth strategies.
 
 **Q3. What is climate risk intelligence?**
+
 Climate risk intelligence involves analyzing environmental threats to assess potential impacts on operations, assets, and supply chains.
